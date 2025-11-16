@@ -4,7 +4,7 @@
 # Geländestücke
 - [[Graben]]
 - [[Felswand]]
-## Befestigungen
-- [[Bergkanone]]
-- [[Berg Volkitekanone]]
-- [[Laser Blaster]]
+- Befestigungen
+  - [[Bergkanone]]
+  - [[Berg Volkitekanone]]
+  - [[Laser Blaster]]
