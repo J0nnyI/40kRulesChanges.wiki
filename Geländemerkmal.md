@@ -1,0 +1,1 @@
+Beschreibt einen Teil einer Kachel, z.B. eine Felswand
