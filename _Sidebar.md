@@ -13,7 +13,7 @@
   - [[Laser Blaster]]
 # Geländeeigenschaften
 - [[Höhenunterschied]]
-- [[Verstärkt]]
+- [[Trefferresistent]]
 - [[Sichtblockade X"]]
 # Definitionen
 - [[Kachel]]
