@@ -1,0 +1,1 @@
+Dieses WIki befasst sich mit den Hausregeln, Regelanpassungen und Terrainregeln für Wh 40k.
