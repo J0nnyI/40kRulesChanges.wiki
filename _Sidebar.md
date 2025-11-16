@@ -1,8 +1,10 @@
 # Regeln
 - [[Hausregeln]]
 - [[Datasheet Anpassungen]]
-# [[Schlüsselwörter]]
-
+# Schlüsselwörter
+- [[Barrikade]]
+- [[Verstärkt]]
+- [[Vertiefung]]
 # Geländestücke
 - [[Graben]]
 - [[Felswand]]
