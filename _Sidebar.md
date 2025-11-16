@@ -1,7 +1,7 @@
 # Regeln
 - [[Hausregeln]]
 - [[Datasheet Anpassungen]]
-# Schlüsselwörter
+# Geländeeigenschaften
 - [[Höhenunterschied]]
 - [[Verstärkt]]
 - [[Sichtblockade X"]]
