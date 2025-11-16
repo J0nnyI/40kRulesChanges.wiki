@@ -1,11 +1,7 @@
 # Regeln
 - [[Hausregeln]]
 - [[Datasheet Anpassungen]]
-# Geländeeigenschaften
-- [[Höhenunterschied]]
-- [[Verstärkt]]
-- [[Sichtblockade X"]]
-# Geländestücke
+# Geländemerkmale
 - [[Graben]]
 - [[Felswand]]
 - [[Metallwand]]
@@ -15,6 +11,10 @@
   - [[Bergkanone]]
   - [[Berg Volkitekanone]]
   - [[Laser Blaster]]
+# Geländeeigenschaften
+- [[Höhenunterschied]]
+- [[Verstärkt]]
+- [[Sichtblockade X"]]
 # Definitionen
 - [[Kachel]]
 - [[Stacken]]
