@@ -4,7 +4,7 @@
 # Schlüsselwörter
 - [[Höhenunterschied]]
 - [[Verstärkt]]
-- [[Vertiefung]]
+- [[Sichtblockade X"]]
 # Geländestücke
 - [[Graben]]
 - [[Felswand]]
