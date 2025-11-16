@@ -14,4 +14,5 @@
   - [[Laser Blaster]]
 # Definitionen
 - [[Kachel]]
-- [[stackt]]
+- [[Stacken]]
+- [[Geländemerkmal]]
