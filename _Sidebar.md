@@ -2,7 +2,7 @@
 - [[Hausregeln]]
 - [[Datasheet Anpassungen]]
 # Schlüsselwörter
-- [[Barrikade]]
+- [[Höhenunterschied]]
 - [[Verstärkt]]
 - [[Vertiefung]]
 # Geländestücke
