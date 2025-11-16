@@ -1,6 +1,7 @@
 # Regeln
 - [[Hausregeln]]
 - [[Datasheet Anpassungen]]
+- [[Schlüsselwörter]]
 # Geländestücke
 - [[Graben]]
 - [[Felswand]]
