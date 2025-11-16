@@ -8,6 +8,8 @@
 # Geländestücke
 - [[Graben]]
 - [[Felswand]]
+- [[Metallwand]]
+- [[Treppe]]
 - Befestigungen
   - [[Bunker]]
   - [[Bergkanone]]
