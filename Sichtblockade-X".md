@@ -1,7 +1,7 @@
 # Regeln
 ## Sichtbarkeit
 - Bedingung
-  - Beide Modelle befinden sich in einem Bereich mit diesem Geländemerkmal
+  - Alle Sichtlinien zwischen den Modellen werden durch [[Geländemerkmale|Geländemerkmal]] mit dieser Eigenschaft blockiert
   - Keines der Modelle ist größer als x
     - im Zweifel ist diese Bedingung erfüllt
     - haben die Vertiefungen unterschiedliche x-werte, gilt der größere
