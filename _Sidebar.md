@@ -12,7 +12,7 @@
   - [[Berg Volkitekanone]]
   - [[Laser Blaster]]
 # Geländeeigenschaften
-- [[Höhenunterschied]]
+- [[Höhenunterschied X"]]
 - [[Trefferresistent]]
 - [[Sichtblockade X"]]
 # Definitionen
