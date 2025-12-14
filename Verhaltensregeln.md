@@ -20,3 +20,16 @@
     2. Schweres Fehlverhalten (Direkte, ernst gemeinte, persönliche Beleidigungen, gezielte Regelverstöße) können durch einen beliebigen Spieler abgemahnt und durch den Entscheidungsträger bestätigt werden.  
        Wiederholt sich das Verhalten während des Termins nach einer Abmahnung, erhält die Person für jede Wiederholung einen Strike.
     3. Wenn man krank ist, hat man sich mindestens 60 Minuten vor Spielbeginn abzumelden und nicht an dem Spiel teilzunehmen.
+
+# Beispiele
+## Akzeptabel
+- Es gab einen nicht trivialen Unfall in der Familie und man nimmt unentschuldigt nicht Teil
+- Man ist Krank und meldet sich 60 Minuten vor Terminbeginn ab
+- Man hat 15 Minuten Fahrtweg, ist unerwartet über nacht krank geworden und meldet sich 30 Minuten vor Terminbeginn krank
+- Man kommt bis zu 15 Minuten zu spät.
+## Inakzeptabel
+- Man ist Krank und meldet sich nach Terminbeginn ab (1 Strike)
+- Man hat sich mit der Uhrzeit vertan und kommt deswegen nicht (1 Strike)
+- Man meldet sich nicht und taucht einfach nicht auf (2 Strikes)
+- Man taucht zu dem Termin nicht auf und entschuldigt sich mehr als einen Tag später ohne kritischen Grund (2 Strikes)
+- Man meldet sich wiederholt kurz vor Fristbeginn wegen Krankheit ab (1 Strike ab der ersten Warnung)
