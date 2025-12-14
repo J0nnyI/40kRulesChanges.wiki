@@ -1,3 +1,5 @@
-Der obere Bereich der Felswand hat das `Hill` Schlüsselwort.
+Auf der Treppe können keine Miniaturen abgestellt werden
 
-Die Felswand hat die [[Nahkampfreichweite X"]] und [[Sichtblockade 2"|Sichtblockade X"]] Keywords
+Der obere Bereich hat das `Hill` Schlüsselwort.
+
+Die Wand hat die [[Nahkampfreichweite 3"|Nahkampfreichweite X"]] und [[Sichtblockade 2"|Sichtblockade X"]] Keywords
