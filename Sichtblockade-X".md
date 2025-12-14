@@ -7,3 +7,8 @@
     - haben die Vertiefungen unterschiedliche x-werte, gilt der größere
 - Wirkung
   - die Modelle sehen sich nicht
+
+
+# FAQ:
+Q: Was Passiert, wenn ein angreifendes Modell ein Zielmodell sieht, welches die o.g. Bedingungen nicht erfüllt?
+A: Da dieses Modell als Ziel ausgewählt werden kann, ist es in der Lage auf die Zieleinheit zu schießen
