@@ -1,5 +1,6 @@
 # Regeln
 - [[Hausregeln]]
+- [[Verhaltensregeln]]
 - [[Datasheet Anpassungen]]
 # Geländemerkmale
 - [[Graben]]
