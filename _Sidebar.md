@@ -4,9 +4,13 @@
 - [[Datasheet Anpassungen]]
 # Geländemerkmale
 - [[Graben]]
+- [[Graben Schützenplattform]]
 - [[Felswand]]
 - [[Metallwand]]
 - [[Treppe]]
+- [[Bunker]]
+- [[Klippenbefestigungsanlage]]
+- [[Titanische Befestigung]]
 - Befestigungen
   - [[Bunker]]
   - [[Bergkanone]]
