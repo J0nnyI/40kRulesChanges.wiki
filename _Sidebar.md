@@ -19,7 +19,7 @@
 # Geländeeigenschaften
 - [[Nahkampfreichweite X"]]
 - [[Treffermalus]]
-- [[Sichtblockade X"]]
+- [[Sichtblockade X]]
 # Definitionen
 - [[Kachel]]
 - [[Stacken]]
