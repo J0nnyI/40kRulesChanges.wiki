@@ -19,7 +19,7 @@ Warhound: 2
 Reaver: 4
 Warlord: 8
 
-##Hintergrund:
+## Hintergrund:
 - Ich möchte die Nutzung von Schweren Waffen gegen den Titanen fördern, den kleinen Einheiten aber auch die Möglichkeit geben sich daran zu beteiligen
 - ich möchte mehr Strategie in der Zielpriorisierung haben
 - ich möchte sichergehen, dass Panzerbrechende Waffen nicht einfach am Schild abprallen würden
