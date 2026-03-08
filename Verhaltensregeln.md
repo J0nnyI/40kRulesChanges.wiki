@@ -4,11 +4,18 @@
 3. Wenn jemand 3 Strikes angesammelt hat, wird er aus Spielen in der Gruppe ausgeschlossen bis diese nicht mehr aktiv sind
 4. Das Austeilen eines Strikes wird als solches eindeutig und unmissverständlich in einem privaten Gespräch inklusive Begründung mitgeteilt.
 # 2: Verhalten
-1. Pünktlichkeit    
+1. Zeitplanung
+  1. Pünktlichkeit
     1. Man hat einen Termin bis spätestens 60 Minuten vor Spielbeginn oder an dem Frühesten vorhersehbaren zeitpunkt danach abzusagen
     2. Der Grund einer Absage muss diese rechtfertigen
     3. Kritische Situationen hebeln die Oberen Regeln aus (z.B. Unfälle oder Unfälle dritter, Verletzung etc)
     4. Ein Verstoß gegen diese Regeln kann einen Strike zur folge haben
+  2. Eingeplante Zeit
+    1. Vor dem Spiel stimmen alle Spieler einer Armeegröße zu
+    2. Spieler haben sich an dem Abend Zeit zu nehmen entsprechend der erwarteten Länge des Spiels. Diese hängt von der Geplanten Armeegröße ab.
+      1. Erfahrungswerte sind (hier)[#Zu erwartende Spielzeiten] Dokumentiert
+      2. Gibt es keine Erfahrungswerte, ist von 8 Stunden auszugehen
+      3. Erfahrungswerte werden nach einem Spiel Dokumentiert und entsprechend aktualisiert
 2. Diskussionen & Entscheidungsfindung
     1. In einem Spiel gibt es Einen Entscheidungsträger, welcher versucht Regelunklarheiten unparteiisch aufzulösen
     2. Wenn der Entscheidungsträger eine Regeldiskussion beendet ist die Entscheidung für die Dauer des Spiels zu akzeptieren
@@ -20,6 +27,11 @@
     2. Schweres Fehlverhalten (Direkte, ernst gemeinte, persönliche Beleidigungen, gezielte Regelverstöße) können durch einen beliebigen Spieler abgemahnt und durch den Entscheidungsträger bestätigt werden.  
        Wiederholt sich das Verhalten während des Termins nach einer Abmahnung, erhält die Person für jede Wiederholung einen Strike.
     3. Wenn man krank ist, hat man sich mindestens 60 Minuten vor Spielbeginn abzumelden und nicht an dem Spiel teilzunehmen.
+
+## Zu erwartende Spielzeiten
+| Spieler/Seite | Punkte/Seite | Zeit |
+|---|---|---|
+| 2 | 5000 | 10h |
 
 # Beispiele
 ## Akzeptabel
