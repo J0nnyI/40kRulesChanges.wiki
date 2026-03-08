@@ -31,3 +31,8 @@ im Zweifel ist ein Modell nicht sichtbar
 # Optionale Regeln
   1. Manche Regeln in diesem Dokument sind als “Optionale Regeln” markiert.
 Vor dem Spielbeginn müssen sich alle Parteien darauf einigen, ob sie diese Regeln nutzen wollen oder nicht.
+
+# Zu erwartende Spielzeiten
+| Spieler/Seite | Punkte/Seite | Zeit |
+|---|---|---|
+| 2 | 5000 | 10h |
