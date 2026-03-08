@@ -13,7 +13,7 @@
     2. Eingeplante Zeit
         1. Vor dem Spiel stimmen alle Spieler einer Armeegröße zu
         2. Spieler haben sich an dem Abend Zeit zu nehmen entsprechend der erwarteten Länge des Spiels. Diese hängt von der Geplanten Armeegröße ab.
-            1. Erfahrungswerte sind [[# Zu erwartende Spielzeiten]] Dokumentiert
+            1. Erfahrungswerte sind [hier](#-Zu-Erwartende-Spielzeiten) Dokumentiert
             2. Gibt es keine Erfahrungswerte, ist von 8 Stunden auszugehen
             3. Erfahrungswerte werden nach einem Spiel Dokumentiert und entsprechend aktualisiert
 2. Diskussionen & Entscheidungsfindung
