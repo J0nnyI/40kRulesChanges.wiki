@@ -27,6 +27,15 @@
     2. Schweres Fehlverhalten (Direkte, ernst gemeinte, persönliche Beleidigungen, gezielte Regelverstöße) können durch einen beliebigen Spieler abgemahnt und durch den Entscheidungsträger bestätigt werden.  
        Wiederholt sich das Verhalten während des Termins nach einer Abmahnung, erhält die Person für jede Wiederholung einen Strike.
     3. Wenn man krank ist, hat man sich mindestens 60 Minuten vor Spielbeginn abzumelden und nicht an dem Spiel teilzunehmen.
+4. Reparaturen an Miniaturen
+    1. Zeitkritische Reparaturen (z.B. halb abgebrochene Teile) werden entweder Geproxt oder direkt repariert
+    2. Nicht-Zeitkritische Reparaturen (z.B. vollständig abgebrochene Teile) werden nach dem Spiel repariert
+5. Zeiten während eines Zuges
+    1. Versuche die Entscheidungen/Einheit auf <60 Sekunden, Idealerweise <30 Sekunden zu halten
+        - Wenn du dich nicht entscheiden kannst, was du mit einem Modell machen sollst, nutze einen Würfel als Tiebreaker
+        - Hintergrund: diese Entscheidungen summieren sich bei großen spielen sehr schnell auf
+6. Pause
+    1. Wenn du merkst, dass du gestresst, überreizt und generell ausgelaugt bist, bitte um eine Spielpause. Die Aktuelle Faustregel liegt bei 15 min alle 1-1,5h
 
 ## Zu erwartende Spielzeiten
 | Spieler/Seite | Punkte/Seite | Zeit |
