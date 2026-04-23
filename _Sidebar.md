@@ -1,8 +1,8 @@
 # Regeln
 - [[Hausregeln]]
-- [[Apocalypse (4k , Abgekürzte Offizielle Regeln)]]
 - [[Verhaltensregeln]]
 - [[Datasheet Anpassungen]]
+- [[Apocalypse (4k , Abgekürzte Offizielle Regeln)]]
 - [[Enginekill (Titanen Gamemode)]]
 # Geländemerkmale
 - [[Graben]]
