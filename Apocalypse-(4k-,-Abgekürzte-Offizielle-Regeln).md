@@ -14,6 +14,7 @@ Alle Regeln sind Optional, die Angehakten werden Standardmäßig genutzt
     - Aufstellen von bis zu 25% der Armee in Punkten
   - Runde 3
     - Aufstellen des Rests
+- [ ] Mehrere Kontingente pro Spieler
 ## Zugstruktur
 - [ ] Strikte Struktur
   - Man darf im Zug des Gegners keine Fähigkeiten oder Stratageme nutzen, die es einem erlauben sich zu Bewegen, Schießen oder Kämpfen
@@ -37,3 +38,14 @@ Alle Regeln sind Optional, die Angehakten werden Standardmäßig genutzt
   - Die Hit, Wound, Save und Damage Rolls werden übersprungen
   - Die Zieleinheit 1d3 oder 1d6 Mortal Wounds
   - Der Würfel wird Kontextabhängig von den Spielern gewählt
+
+# Spielfeldgröße
+Vorhandenes Spielfeld:
+66"x90" = 5940"²
+Empfohlene Spielfeldgrößen:
+
+| Spielgröße (Gesamt) | Seitenmaße Angepasst | Seitenmaße Offiziell | Flächenabweichung|
+| ------------------- | -------------------- | -------------------- | ---------------- |
+| 9k                  | 72"x72"              | 66"x78"              | - 0,7%           |
+| 12k                 | 72"x96"              | 66"x 90"             | - 14%            |
+> Das Offizielle Spielfeldmaß ist 72" breit, 6" breiter als unser Spielfeld. Um die Differenz auszugleichen, wird das Längenmaß angepasst um die Fläche gleich zu halten
