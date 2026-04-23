@@ -49,7 +49,7 @@ Alle Regeln sind Optional, die Angehakten werden Standardmäßig genutzt
   - Infanterieeinheiten greifen nur mit einem Waffenprofil an
   - Modelle, die diese Waffe nicht ausgerüstet haben, greifen nicht an
 - [ ] Ressourcen Sparen
-  - Einheiten können [[#Ressourcen Sparen]] Aktion ausführen
+  - Einheiten können die [Ressourcen Sparen](#Ressourcen Sparen) Aktion ausführen
 
 ### Ressourcen Sparen
 
