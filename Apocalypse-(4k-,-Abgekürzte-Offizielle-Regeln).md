@@ -1,5 +1,6 @@
 # Vorwort
 Alle Regeln sind Optional, die Angehakten werden Standardmäßig genutzt
+mit Inoffiziell markierte regeln sind Hausregeln, die so nicht im GW Regelwerk stehen
 
 # Optionale Basisregeln
 ## Aufbau
@@ -49,9 +50,27 @@ Alle Regeln sind Optional, die Angehakten werden Standardmäßig genutzt
   - Infanterieeinheiten greifen nur mit einem Waffenprofil an
   - Modelle, die diese Waffe nicht ausgerüstet haben, greifen nicht an
 - [ ] Ressourcen Sparen
-  - Einheiten können die [Ressourcen Sparen](#Ressourcen Sparen) Aktion ausführen
+  - Einheiten können die [Ressourcen Sparen](#Ressourcen-Sparen) Aktion ausführen
 
-### Ressourcen Sparen
+### Ressourcen Sparen (Aktion)
+**BEGINN**
+- Deine Fernkampfphase
+**EINHEITEN**
+- Eine Einheit
+- Mindestens eine Fernkampfwaffe mit mindestens einer Feindlichen Einheit in Reichweite
+  - Inoffiziell: die Feindliche Einheit muss ein gültiges Ziel sein
+**ABSCHLUSS**
+- Sofort
+**BEI ABSCHLUSS**
+- Du erhälst einen Ressourcenpunkt
+#### Ressourcenpunkte
+- Kostet einen Ressourcenpunkt
+- Nach dem Wurf
+- Bei Hit, Wound, Damage, Safe, Advance, Charge, Escape, Hazardous, Number of Attacks
+- Für eine Attacke, Einheit oder Modell
+- Re-Roll des Wurfs
+
+
 
 # Spielfeldgröße
 Vorhandenes Spielfeld:
