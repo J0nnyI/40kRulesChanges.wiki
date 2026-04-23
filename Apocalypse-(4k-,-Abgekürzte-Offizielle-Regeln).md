@@ -14,10 +14,17 @@ Alle Regeln sind Optional, die Angehakten werden Standardmäßig genutzt
     - Aufstellen von bis zu 25% der Armee in Punkten
   - Runde 3
     - Aufstellen des Rests
-- [ ] Mehrere Kontingente pro Spieler
+- [ ] Mehrere Detachments pro Spieler
+  - Ein Kontingent kann bis zu 3k Punkten an Modellen enthalten
+  - Jedes Detachment ist eine Eigenständige Liste
+  - (Inoffiziell) Eine solches Detachment ist mindestens ~2k Punkte stark
 ## Zugstruktur
 - [ ] Strikte Struktur
   - Man darf im Zug des Gegners keine Fähigkeiten oder Stratageme nutzen, die es einem erlauben sich zu Bewegen, Schießen oder Kämpfen
+  - Die Nahkampfphase Folgt wie normal ab
+- [ ] Eine Reaktion
+  - Man darf im Zug des Gegners eine Fähigkeit oder Stratageme nutzen, die es einem erlauben sich zu Bewegen, Schießen oder Kämpfen
+  - Ausnahme: Mehrspieler. In diesem Fall bekommt jeder Spieler eine Reaktion pro Zug  
   - Die Nahkampfphase Folgt wie normal ab
 ## Erste Schlachtrunde
 - [ ] Nebel des krieges
@@ -38,6 +45,13 @@ Alle Regeln sind Optional, die Angehakten werden Standardmäßig genutzt
   - Die Hit, Wound, Save und Damage Rolls werden übersprungen
   - Die Zieleinheit 1d3 oder 1d6 Mortal Wounds
   - Der Würfel wird Kontextabhängig von den Spielern gewählt
+- [ ] Eine Waffe
+  - Infanterieeinheiten greifen nur mit einem Waffenprofil an
+  - Modelle, die diese Waffe nicht ausgerüstet haben, greifen nicht an
+- [ ] Ressourcen Sparen
+  - Einheiten können [[#Ressourcen Sparen]] Aktion ausführen
+
+### Ressourcen Sparen
 
 # Spielfeldgröße
 Vorhandenes Spielfeld:
