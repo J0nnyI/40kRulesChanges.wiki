@@ -1,5 +1,6 @@
 # Regeln
 - [[Hausregeln]]
+- [[Apocalypse (4k , Abgekürzte Offizielle Regeln)]]
 - [[Verhaltensregeln]]
 - [[Datasheet Anpassungen]]
 - [[Enginekill (Titanen Gamemode)]]
