@@ -25,9 +25,8 @@ der Spieler wirft einen D6 für jedes Modell. Für jede 6+ erleidet die Einheit 
 ## Der sieht den doch nicht #2!
 ### Bedingung:
 Eine Infanterieeinheit befindet vollständig sich im Graben
-Die Angreifende Einheit befindet sich nicht im Graben
 ### Sonderregel
-Verschlechtere die Hit-Charakteristik angreifender Fernkampf-Waffen um 1
+Die Einheit bekommt das Stealth Keyword
 
 ## Da wirste doch taub von
 ### Bedingung:
