@@ -6,21 +6,35 @@ mit Inoffiziell markierte regeln sind Hausregeln, die so nicht im GW Regelwerk s
 ## Aufbau
 - [ ] Massenorganisation
   - Wähle kein Detachment
-- [ ] Welle um Welle
+- [X] Welle um Welle
+> Diese Sektion wurde umgeschrieben, damit die Regeln eindeutiger sind
+  - Beim Listenbau:
+    - Teile deine Armee in 4 möglichst gleich große Kompanien auf.
+    - Alle Einheiten befinden sich Vorerst außerhalb des Spiels
+  - Nach dem Listenbau, während der Spielsession:
+    - Bestimme 2 Kompanien, die in dem Schritt Armeen Aufstellen aufgestellt werden sollen.
+    - Diese Einheiten befinden sich nun im Spiel
   - Armee Aufstellen (vor Runde 1)
-    - Maximal 50% der Armee in Punkten
-    - Alternativ: Eine einzelne Einheit, die Teurer als 50% der Armeepunkte ist (z.B. ein Titan)
-    - Rest -> Strategische Reserve
-  - Runde 2
-    - Aufstellen von bis zu 25% der Armee in Punkten
-  - Runde 3
-    - Aufstellen des Rests
+    - Die Spieler bestimmen eine Aufstellungsreihenfolge.
+    - Die Spieler stellen nach einander eine Kompanie auf.
+    - Anschließend stellen sie der Reihe nach die 2. Kompanie auf
+  - Erste Kommandophase Runde 2
+    - Die Spieler Wählen nach einander eine noch nicht gewählte Kompanie
+    - Diese Kompanie befindet sich nun in der Reserve
+    - Diese Regel Ignoriert das Reservelimit
+    - In der Bewegungsphase einer Seite müssen die Spieler Ausreichend viele Modelle aus der Reserve auf das Spielfeld setzen, bis sie ihr Reservenlimit wieder erfüllen. Sollte dies nicht möglich sein, erhöhe die Maximaldistanz vom Spielfeldrand auf 10"
+    - Ist eine Einheit zu groß für dieses Limit, kann sie Dennoch so aufgestellt werden, dass sie den Spielfeldrand berührt
+  - Erste Kommandophase Runde 3
+    - Die letzte verbliebene Kompanie befindet sich nun in der Reserve
+    - Diese Regel Ignoriert das Reservelimit
+    - In der Bewegungsphase einer Seite müssen die Spieler Ausreichend viele Modelle aus der Reserve auf das Spielfeld setzen, bis sie ihr Reservenlimit wieder erfüllen. Sollte dies nicht möglich sein, erhöhe die Maximaldistanz vom Spielfeldrand auf 10"
+    - Ist eine Einheit zu groß für dieses Limit, kann sie Dennoch so aufgestellt werden, dass sie den Spielfeldrand berührt
 - [ ] Mehrere Detachments pro Spieler
   - Ein Kontingent kann bis zu 3k Punkten an Modellen enthalten
   - Jedes Detachment ist eine Eigenständige Liste
   - (Inoffiziell) Eine solches Detachment ist mindestens ~2k Punkte stark
 ## Zugstruktur
-- [ ] Strikte Struktur
+- [X] Strikte Struktur
   - Man darf im Zug des Gegners keine Fähigkeiten oder Stratageme nutzen, die es einem erlauben sich zu Bewegen, Schießen oder Kämpfen
   - Die Nahkampfphase Folgt wie normal ab
 - [ ] Eine Reaktion
@@ -28,15 +42,15 @@ mit Inoffiziell markierte regeln sind Hausregeln, die so nicht im GW Regelwerk s
   - Ausnahme: Mehrspieler. In diesem Fall bekommt jeder Spieler eine Reaktion pro Zug  
   - Die Nahkampfphase Folgt wie normal ab
 ## Erste Schlachtrunde
-- [ ] Nebel des krieges
-  - Die Reichweite aller Fernkampfwaffen von non-Titanic Modellen ist 24"
-- [ ] Sie geben alles
+- [X] Nebel des Krieges
+  - Die Reichweite aller Fernkampfwaffen zwischen Modelle ohne dem Titanic Keyword ist 24"
+- [X] Sie geben alles
   - Nur im ersten Zug
   - Einheiten überleben mit einem Modell und einer Wunde
   - Besagte Einheiten werden Markiert
   - Markierte Einheiten werden am Ende der Schlachtrunde zerstört
 ## Bewegungsphase
-- [ ] Einsatzbereite Verstärkung
+- [X] Einsatzbereite Verstärkung
   - Der Reinforcement-Step wird mit dem Movement-Step zusammen geführt
   - Diese Einheiten dürfen sich nicht mehr bewegen (steht nicht explizit in den Regeln)
 ## Attackieren (Fern- und Nahkampf)
